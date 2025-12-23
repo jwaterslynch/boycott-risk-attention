@@ -1,0 +1,5 @@
+brand,event_id,event_date,source,description
+tesla,tesla_20250214,2025-02-14,manual_from_headlines,National boycott of Tesla urged
+tesla,tesla_20250215,2025-02-15,manual_from_headlines,Continued boycott coverage
+tesla,tesla_20250311,2025-03-11,manual_from_headlines,Trump response to boycott calls
+tesla,tesla_20250329,2025-03-29,manual_from_headlines,Global anti-Musk protests planned

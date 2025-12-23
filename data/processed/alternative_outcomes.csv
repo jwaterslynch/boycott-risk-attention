@@ -1,0 +1,3 @@
+outcome,predictor,coefficient,t_stat,p_value,n
+realized_volatility,boycott_mentions_t-1,4.925182002892751e-05,0.4555745116797398,0.648721889276058,3819
+absolute_return,boycott_mentions_t,7.858008735582954e-05,0.6386671302204459,0.5230909095350287,2847

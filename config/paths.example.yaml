@@ -1,0 +1,8 @@
+brandwatch:
+  duckdb_path: "/Users/julianwaterslynch/OneDrive - Alfaisal University/1. Research/Brandwatch Database/brandwatch.duckdb"
+
+ravenpack:
+  raw_dir: "/Users/julianwaterslynch/Data/Ravenpack/raw"
+
+refinitiv:
+  raw_dir: "/Users/julianwaterslynch/Data/Refinitiv/raw"

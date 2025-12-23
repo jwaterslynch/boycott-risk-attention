@@ -1,0 +1,94 @@
+# =============================================================================
+# Secrets & Credentials
+# =============================================================================
+.env
+.env.*
+*.key
+secrets.toml
+config/ravenpack.toml
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.eikon-venv/
+
+# =============================================================================
+# IDE & Editor
+# =============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# =============================================================================
+# Jupyter
+# =============================================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =============================================================================
+# Large Data Files (excluded from repo)
+# =============================================================================
+# Raw Brandwatch exports (too large, ~425MB)
+data/raw/brandwatch/
+
+# Raw RavenPack exports
+data/raw/ravenpack/
+
+# Large processed files (>10MB)
+data/processed/layer1_clean_posts.csv
+data/processed/layer1_clean_posts.parquet
+data/processed/boycott_text_samples.csv
+data/processed/boycott_text_coding_template.csv
+
+# Archive folders
+data/processed/ARCHIVE_INVALID/
+
+# =============================================================================
+# Caches & Temporary Files
+# =============================================================================
+.cache/
+*.log
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# Output files that can be regenerated
+# =============================================================================
+*.png
+!data/processed/*.png
+
+# =============================================================================
+# OS-specific
+# =============================================================================
+.DS_Store
+Thumbs.db

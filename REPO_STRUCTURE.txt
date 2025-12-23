@@ -1,0 +1,333 @@
+BOYCOTT-RISK-ATTENTION PROJECT - COMPLETE FILE STRUCTURE
+========================================================
+
+This document provides a complete file/folder structure of the boycott-risk-attention repository
+for sharing with AI assistants or collaborators.
+
+Generated: 2025-01-XX
+
+ROOT DIRECTORY
+==============
+boycott-risk-attention/
+│
+├── CONFIGURATION FILES
+│   ├── pyproject.toml                          # Python project dependencies
+│   └── check_tesla_setup.py                   # Tesla setup verification script
+│
+├── CONFIG DIRECTORY
+│   └── config/
+│       ├── dim_brand_company.csv               # Brand dimension table (mappings)
+│       ├── paths.example.yaml                  # Example paths configuration
+│       ├── paths.yaml                          # Actual paths configuration (may contain secrets)
+│       ├── ravenpack.toml                      # RavenPack API configuration
+│       └── search_terms_tesla_boycott.yaml    # Tesla boycott search terms
+│
+├── DOCUMENTATION FILES (Root Level)
+│   ├── README.md                               # Main project README
+│   ├── QUICK_START.md                          # Quick start guide
+│   ├── PROJECT_STATUS.md                       # Current project status
+│   ├── ACTION_PLAN.md                          # Action plan document
+│   ├── ANALYSIS_PLAN.md                        # Analysis plan
+│   ├── STUDY_FRAMING.md                        # Study framing options
+│   │
+│   ├── AUDIT DOCUMENTS
+│   ├── AUDIT_FINDINGS.md                       # ⭐ Main audit findings (CRITICAL)
+│   ├── AUDIT_FINDINGS_SUMMARY.md               # Audit findings summary
+│   ├── AUDIT_PROTOCOL_EXECUTION.md             # Audit protocol execution log
+│   ├── AUDIT_RESULTS_SUMMARY.md                # Audit results summary
+│   ├── AUDIT_CHECKLIST.md                      # Audit checklist
+│   ├── QUICK_AUDIT_CHECKLIST.md                # Quick audit checklist
+│   ├── CALCULATION_VERIFICATION.md            # ⭐ CAR calculation verification
+│   ├── CONSTRUCT_VALIDITY.md                  # ⭐ Construct validity assessment
+│   ├── DATA_LINEAGE.md                         # ⭐ Data lineage documentation
+│   ├── RECOMMENDED_FIXES.md                    # ⭐ Prioritized fixes list
+│   └── CLEAN_SAMPLE_DEFINITION.md              # ⭐ Clean sample definition
+│   │
+│   ├── CLASSIFIER DOCUMENTS
+│   ├── BOYCOTT_CLASSIFIER.md                   # Original classifier documentation
+│   ├── BOYCOTT_CLASSIFIER_DOCS.md              # Classifier docs
+│   ├── BOYCOTT_CLASSIFIER_V2.md                # ⭐ Classifier v2 documentation
+│   ├── CLASSIFIER_VALIDATION_RESULTS.md         # Classifier validation results
+│   ├── CLASSIFIER_AUDIT_GUIDE.md               # Classifier audit guide
+│   ├── CLASSIFIER_AUDIT_SUMMARY.md             # Classifier audit summary
+│   ├── CLASSIFIER_REFINEMENT_SUMMARY.md        # Classifier refinement summary
+│   ├── CLASSIFIER_REVIEW_GUIDE.md              # Classifier review guide
+│   ├── CODING_GUIDE_BOYCOTT_CLASSIFIER.md      # Coding guide
+│   ├── UNDERSTANDING_THE_CLASSIFIER.md         # Understanding the classifier
+│   │
+│   ├── ANALYSIS DOCUMENTS
+│   ├── CAR_ANALYSIS_SUMMARY.md                 # CAR analysis summary
+│   ├── CAR_CALCULATION_DEBUG.md                 # CAR calculation debug
+│   ├── COMBINED_PANEL_ANALYSIS.md               # Combined panel analysis
+│   ├── BOYCOTT_EVENTS_README.md                 # Boycott events README
+│   ├── EVENT_CASEBOOK.md                        # Event casebook
+│   ├── STARBUCKS_GAZA_ANALYSIS.md               # Starbucks Gaza analysis
+│   │
+│   ├── INTEGRATION DOCUMENTS
+│   ├── BRANDWATCH_VS_RAVENPACK.md              # Brandwatch vs RavenPack
+│   ├── RAVENPACK_INTEGRATION.md                 # RavenPack integration guide
+│   ├── RAVENPACK_LOADING_GUIDE.md               # RavenPack loading guide
+│   ├── RAVENPACK_EVENTS_VS_SOURCES.md          # RavenPack events vs sources
+│   ├── REFINITIV_INTEGRATION.md                # Refinitiv integration guide
+│   ├── SOURCE_METADATA_VS_EVENTS.md             # Source metadata vs events
+│   │
+│   ├── METHODS DOCUMENTS
+│   ├── METHODS_INTEGRATED_SKELETON.md          # Methods section skeleton
+│   ├── METHODS_CLASSIFIER_NOTES.md             # Classifier methods notes
+│   ├── METHODS_CLASSIFIER_VALIDATION.md        # Classifier validation methods
+│   ├── METHODS_APPENDIX_CODING_RATIONALE.md    # Coding rationale appendix
+│   ├── CODING_SCHEME.md                         # Coding scheme
+│   │
+│   ├── TESLA DOCUMENTS
+│   ├── TESLA_BOYCOTT_FINDINGS.md                # Tesla boycott findings
+│   ├── TESLA_BOYCOTT_STATUS.md                  # Tesla boycott status
+│   ├── TESLA_INTEGRATION_GUIDE.md               # Tesla integration guide
+│   ├── TESLA_NEWS_ONLY_DESIGN.md                # Tesla news-only design
+│   ├── TESLA_NEXT_STEPS.md                      # Tesla next steps
+│   ├── TESLA_RAVENPACK_DATA_ISSUE.md            # Tesla RavenPack data issue
+│   │
+│   ├── OTHER DOCUMENTS
+│   ├── REFRAMING_OPPORTUNITY.md                # Reframing opportunity
+│   ├── NEXT_STEPS.md                            # Next steps
+│   ├── NEXT_ROUND_COMPLETE.md                   # Next round complete
+│   ├── MEETING_ARTIFACTS.md                     # Meeting artifacts
+│   ├── MEETING_PREP.md                          # Meeting prep
+│   ├── LABELING_STATUS.md                       # Labeling status
+│   ├── PRELABELING_SUMMARY.md                   # Prelabeling summary
+│   ├── TEXT_SAMPLING_README.md                  # Text sampling README
+│   ├── STRESS_TEST_GUIDE.md                     # Stress test guide
+│   └── REPO_CONSOLIDATION.md                    # Repo consolidation notes
+│
+├── SOURCE CODE DIRECTORY
+│   └── src/
+│       └── boycott_risk/                       # Main Python package
+│           ├── __init__.py
+│           ├── config.py                        # Configuration utilities
+│           │
+│           ├── brandwatch/                      # Brandwatch data module
+│           │   ├── __init__.py
+│           │   ├── connect.py                   # Database connection
+│           │   ├── boycott_panel.py             # Boycott panel builder
+│           │   └── text_sampling.py            # Text sampling utilities
+│           │
+│           ├── ravenpack/                       # RavenPack data module
+│           │   ├── __init__.py
+│           │   ├── api_client.py               # RavenPack API client
+│           │   └── events.py                    # Event processing
+│           │
+│           ├── refinitiv/                       # Refinitiv data module
+│           │   ├── __init__.py
+│           │   ├── api_client.py               # Refinitiv API client
+│           │   └── prices.py                   # Price data processing
+│           │
+│           ├── features/                        # Feature engineering
+│           │   ├── __init__.py
+│           │   ├── event_definitions.py        # ⭐ Event definition logic
+│           │   ├── combined_panel.py           # Combined panel builder
+│           │   └── merge_panels.py              # Panel merging utilities
+│           │
+│           └── models/                          # Statistical models
+│               ├── __init__.py
+│               └── event_study.py               # ⭐ Event study (CAR calculation)
+│
+├── SCRIPTS DIRECTORY
+│   └── scripts/
+│       ├── SETUP & UTILITIES
+│       ├── setup_env.sh                         # Environment setup script
+│       ├── check_setup_status.py                # Setup status checker
+│       ├── test_brandwatch_connection.py         # Brandwatch connection test
+│       │
+│       ├── DATA BUILDING
+│       ├── build_boycott_events_all_brands.py    # Build boycott events
+│       ├── build_combined_boycott_news_panel.py  # Build combined panel
+│       ├── build_event_study_data.py            # Build event study data
+│       ├── build_ravenpack_weekly_events.py     # Build RavenPack weekly events
+│       ├── build_event_vignettes.py             # Build event vignettes
+│       │
+│       ├── DATA LOADING
+│       ├── fetch_refinitiv_prices.py            # Fetch Refinitiv prices
+│       ├── load_ravenpack_events_from_csv.py    # Load RavenPack from CSV
+│       ├── export_ravenpack_events_api.py       # Export RavenPack via API
+│       ├── export_ravenpack_events_guide.py     # Export guide
+│       │
+│       ├── ANALYSIS
+│       ├── analyze_car.py                       # Analyze CAR
+│       ├── analyze_boycott_themes.py            # Analyze boycott themes
+│       ├── analyze_classifier_accuracy.py      # Analyze classifier accuracy
+│       ├── analyze_combined_panel.py            # Analyze combined panel
+│       ├── explore_top_boycotts.py               # Explore top boycotts
+│       ├── investigate_key_events.py            # Investigate key events
+│       │
+│       ├── PLOTTING
+│       ├── plot_car.py                           # Plot CAR
+│       ├── plot_boycott_timeseries.py            # Plot boycott timeseries
+│       ├── plot_boycott_themes.py                # Plot boycott themes
+│       ├── plot_weekly_boycott.py                # Plot weekly boycott
+│       │
+│       ├── AUDIT & VALIDATION
+│       ├── audit_boycott_classifier.py          # Audit classifier
+│       ├── audit_boycott_classifier_with_text.py # Audit classifier with text
+│       ├── audit_event_study_plumbing.py        # ⭐ Audit event study plumbing
+│       ├── stress_test_findings.py               # ⭐ Stress test findings
+│       ├── fix_and_recalculate_car.py            # ⭐ Fix and recalculate CAR
+│       │
+│       ├── CLASSIFIER
+│       ├── update_boycott_classifier.py         # Update classifier
+│       ├── sample_boycott_classifier_examples.py # Sample classifier examples
+│       ├── sample_boycott_text.py               # Sample boycott text
+│       ├── prelabel_classifier_samples.py       # Prelabel classifier samples
+│       ├── prepare_labeling_template.py         # Prepare labeling template
+│       ├── aggregate_boycott_coding.py          # Aggregate boycott coding
+│       │
+│       ├── TESLA-SPECIFIC
+│       ├── build_tesla_boycott_events_from_news.py # Build Tesla events from news
+│       ├── tesla_event_study.py                 # Tesla event study
+│       ├── check_tesla_boycott_sample.py        # Check Tesla boycott sample
+│       ├── lookup_tesla_entity_id.py            # Lookup Tesla entity ID
+│       ├── update_tesla_entity_id.py            # Update Tesla entity ID
+│       ├── rp_pull_tesla_boycott_events.py       # Pull Tesla boycott events
+│       ├── rp_pull_tesla_boycott_events_old.py  # Old version
+│       ├── rp_pull_tesla_boycott_events_v2.py   # Version 2
+│       ├── rp_utils.py                           # RavenPack utilities
+│       │
+│       ├── OTHER
+│       ├── check_events_csv.py                  # Check events CSV
+│       ├── run_boycott_eda.py                    # Run boycott EDA
+│       ├── robustness_checks.py                 # Robustness checks
+│       └── starbucks_mena_report.py             # Starbucks MENA report
+│
+├── DATA DIRECTORY
+│   └── data/
+│       ├── raw/                                 # Raw data (not in repo)
+│       │   ├── brandwatch/                      # Brandwatch raw CSVs
+│       │   ├── ravenpack/                       # RavenPack raw data
+│       │   │   ├── events_5brands_2019_2024.csv
+│       │   │   ├── events_all_brands_2019_2024.csv
+│       │   │   ├── events_all_brands_2019_2025.csv
+│       │   │   ├── tesla_boycott_events_2024_2025.csv
+│       │   │   └── tesla_boycott_events_2024_2025.parquet
+│       │   └── refinitiv/                       # Refinitiv raw data
+│       │
+│       └── processed/                          # Processed data
+│           ├── CORE DATASETS
+│           ├── boycott_events_all_brands.csv    # Boycott events (all brands)
+│           ├── boycott_events_all_brands.parquet
+│           ├── combined_boycott_news_panel.csv  # Combined panel
+│           ├── combined_boycott_news_panel.parquet
+│           ├── returns_brand_day.csv            # Daily returns
+│           ├── returns_brand_day.parquet
+│           ├── ravenpack_weekly_events.csv      # RavenPack weekly events
+│           ├── ravenpack_weekly_events.parquet
+│           │
+│           ├── EVENT STUDY DATA
+│           ├── event_list.csv                  # Event list
+│           ├── event_list.parquet
+│           ├── event_windows.csv               # Event windows
+│           ├── event_windows.parquet
+│           ├── car.csv                         # CAR results (original)
+│           ├── car.parquet
+│           ├── car_cleaned.csv                 # ⭐ CAR results (cleaned)
+│           └── car_cleaned.parquet              # ⭐ CAR results (cleaned)
+│           │
+│           ├── CLASSIFIER DATA
+│           ├── boycott_classifier_samples.csv
+│           ├── boycott_classifier_samples_labeled_seed.csv
+│           ├── classifier_accuracy_summary.csv
+│           ├── classifier_audit_boycott_samples.csv
+│           ├── classifier_audit_non_boycott_samples.csv
+│           │
+│           ├── TEXT SAMPLES
+│           ├── boycott_text_samples.csv
+│           ├── boycott_text_coding_template.csv
+│           ├── boycott_sample_chipotle.csv
+│           ├── boycott_summary.csv
+│           ├── boycott_top_weeks.csv
+│           │
+│           ├── TESLA DATA
+│           ├── tesla_ar_panel.csv
+│           ├── tesla_ar_panel.parquet
+│           ├── tesla_boycott_events_from_news.csv
+│           ├── tesla_boycott_events_manual.csv
+│           ├── tesla_boycott_events_verifiable.csv
+│           ├── tesla_boycott_events_with_urls.csv
+│           ├── tesla_boycott_urls_for_verification.csv
+│           ├── tesla_boycott_api_title_search.csv
+│           ├── tesla_boycott_articles_from_ravenpack.csv
+│           ├── tesla_car_by_event.csv
+│           ├── tesla_car_by_event.parquet
+│           ├── tesla_car_summary.csv
+│           ├── tesla_ravenpack_events_2025.csv
+│           ├── tesla_ravenpack_events_feb_mar_2025.csv
+│           ├── tesla_ravenpack_events_for_review.csv
+│           └── tesla_ravenpack_events_mentions_tesla.csv
+│           │
+│           ├── STARBUCKS DATA
+│           ├── starbucks_boycott_global_vs_mena.csv
+│           └── starbucks_boycott_global_vs_mena.parquet
+│           │
+│           └── figures/                        # Generated figures
+│               ├── car_by_brand_type.png
+│               ├── car_by_type.png
+│               ├── car_over_time.png
+│               ├── car_vs_intensity.png
+│               ├── chipotle_boycott_timeseries.png
+│               ├── deliveroo_boycott_timeseries.png
+│               ├── krispy kreme_boycott_timeseries.png
+│               ├── starbucks_boycott_timeseries.png
+│               └── wendy_boycott_timeseries.png
+│
+├── NOTEBOOKS DIRECTORY
+│   └── notebooks/
+│       └── 01_brandwatch_audit.ipynb           # Brandwatch audit notebook
+│
+└── SQL DIRECTORY (if exists)
+    └── sql/
+        ├── analysis/                           # Analysis SQL queries
+        └── brandwatch/                         # Brandwatch SQL queries
+
+KEY FILES FOR AUDIT REVIEW
+==========================
+
+⭐ CRITICAL AUDIT DOCUMENTS:
+- AUDIT_FINDINGS.md                    # Main audit findings summary
+- CALCULATION_VERIFICATION.md          # CAR calculation issues
+- CONSTRUCT_VALIDITY.md                 # Construct validity assessment
+- DATA_LINEAGE.md                      # Data transformation pipeline
+- RECOMMENDED_FIXES.md                  # Prioritized fixes
+- CLEAN_SAMPLE_DEFINITION.md            # Clean sample criteria
+
+⭐ CRITICAL CODE FILES:
+- src/boycott_risk/models/event_study.py        # CAR calculation (HAS BUG)
+- src/boycott_risk/features/event_definitions.py # Event definitions (news-backed bug)
+- scripts/audit_event_study_plumbing.py        # Audit script
+- scripts/stress_test_findings.py               # Stress test script
+- scripts/fix_and_recalculate_car.py            # Fix script
+
+⭐ CRITICAL DATA FILES:
+- data/processed/car_cleaned.parquet            # Cleaned CAR results
+- data/processed/boycott_events_all_brands.parquet # Event definitions
+- config/dim_brand_company.csv                   # Brand mappings
+
+NOTES
+=====
+
+1. Raw data files (Brandwatch CSVs, large RavenPack files) are not included
+   in this structure as they may be too large or contain sensitive data.
+
+2. The DuckDB database for Brandwatch is located at:
+   /Volumes/Jules Hardrive/data/brandwatch/brandwatch.duckdb
+   (Not in repo, referenced in config/paths.yaml)
+
+3. Files marked with ⭐ are particularly important for understanding
+   the audit findings and required fixes.
+
+4. The project uses Python 3.x with dependencies defined in pyproject.toml
+
+5. Main data sources:
+   - Brandwatch: Social media mentions (DuckDB database)
+   - RavenPack: News events (CSV files)
+   - Refinitiv: Stock prices/returns (Parquet files)
+
+END OF STRUCTURE
+================
+

@@ -1,0 +1,11 @@
+metric,value
+overall_accuracy,1.0
+precision,1.0
+recall,1.0
+f1_score,1.0
+true_positives,36.0
+false_positives,0.0
+false_negatives,0.0
+true_negatives,50.0
+total_labeled,86.0
+unclear_labels,0.0

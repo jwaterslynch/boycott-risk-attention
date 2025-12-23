@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550">
+  <defs>
+    <linearGradient id="boycottGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#DC2626;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#DC2626;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="returnGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563EB;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#2563EB;stop-opacity:0.1"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="900" height="550" fill="#FAFAFA"/>
+  
+  <!-- Title -->
+  <text x="450" y="30" font-family="Georgia, serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">Figure 2: Starbucks Gaza Boycott — Social Media Activity vs. Stock Returns</text>
+  <text x="450" y="50" font-family="Georgia, serif" font-size="11" font-style="italic" text-anchor="middle" fill="#6B7280">October – December 2023</text>
+  
+  <!-- Chart area -->
+  <rect x="80" y="70" width="750" height="350" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <!-- Y-axis labels (left - Boycott Mentions) -->
+  <text x="25" y="250" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#DC2626" transform="rotate(-90, 25, 250)">Boycott Mentions (daily)</text>
+  <text x="70" y="85" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#6B7280">80</text>
+  <text x="70" y="145" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#6B7280">60</text>
+  <text x="70" y="205" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#6B7280">40</text>
+  <text x="70" y="265" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#6B7280">20</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="9" text-anchor="end" fill="#6B7280">0</text>
+  
+  <!-- Y-axis labels (right - Cumulative Return) -->
+  <text x="875" y="250" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2563EB" transform="rotate(90, 875, 250)">Cumulative Return (%)</text>
+  <text x="840" y="85" font-family="Arial, sans-serif" font-size="9" text-anchor="start" fill="#6B7280">+5%</text>
+  <text x="840" y="175" font-family="Arial, sans-serif" font-size="9" text-anchor="start" fill="#6B7280">0%</text>
+  <text x="840" y="265" font-family="Arial, sans-serif" font-size="9" text-anchor="start" fill="#6B7280">−5%</text>
+  <text x="840" y="355" font-family="Arial, sans-serif" font-size="9" text-anchor="start" fill="#6B7280">−10%</text>
+  
+  <!-- Grid lines -->
+  <line x1="80" y1="170" x2="830" y2="170" stroke="#E5E7EB" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="260" x2="830" y2="260" stroke="#E5E7EB" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="80" x2="830" y2="80" stroke="#E5E7EB" stroke-width="0.5" stroke-dasharray="4,4"/>
+  
+  <!-- Zero line for returns -->
+  <line x1="80" y1="170" x2="830" y2="170" stroke="#9CA3AF" stroke-width="1"/>
+  
+  <!-- X-axis (dates) -->
+  <text x="130" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Oct 7</text>
+  <text x="230" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Oct 21</text>
+  <text x="330" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Nov 4</text>
+  <text x="430" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Nov 18</text>
+  <text x="530" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Dec 2</text>
+  <text x="630" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Dec 16</text>
+  <text x="730" y="435" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Dec 30</text>
+  
+  <!-- BOYCOTT MENTIONS BARS (red) -->
+  <!-- Oct 7-9: Initial spike after Hamas attack -->
+  <rect x="125" y="305" width="12" height="15" fill="#DC2626" opacity="0.7"/>
+  <rect x="140" y="290" width="12" height="30" fill="#DC2626" opacity="0.7"/>
+  <rect x="155" y="300" width="12" height="20" fill="#DC2626" opacity="0.7"/>
+  
+  <!-- Oct 13-16: Starbucks Workers United tweet controversy -->
+  <rect x="185" y="260" width="12" height="60" fill="#DC2626" opacity="0.7"/>
+  <rect x="200" y="235" width="12" height="85" fill="#DC2626" opacity="0.7"/>
+  <rect x="215" y="245" width="12" height="75" fill="#DC2626" opacity="0.7"/>
+  
+  <!-- Oct 21-30: Peak boycott activity -->
+  <rect x="245" y="220" width="12" height="100" fill="#DC2626" opacity="0.7"/>
+  <rect x="260" y="195" width="12" height="125" fill="#DC2626" opacity="0.7"/>
+  <rect x="275" y="205" width="12" height="115" fill="#DC2626" opacity="0.7"/>
+  <rect x="290" y="165" width="12" height="155" fill="#DC2626" opacity="0.7"/>
+  <rect x="305" y="140" width="12" height="180" fill="#DC2626" opacity="0.9"/>
+  <rect x="320" y="100" width="12" height="220" fill="#DC2626" opacity="0.9"/>
+  
+  <!-- Nov: Sustained but declining -->
+  <rect x="350" y="200" width="12" height="120" fill="#DC2626" opacity="0.7"/>
+  <rect x="365" y="230" width="12" height="90" fill="#DC2626" opacity="0.7"/>
+  <rect x="380" y="250" width="12" height="70" fill="#DC2626" opacity="0.7"/>
+  <rect x="395" y="245" width="12" height="75" fill="#DC2626" opacity="0.7"/>
+  <rect x="410" y="260" width="12" height="60" fill="#DC2626" opacity="0.7"/>
+  <rect x="425" y="265" width="12" height="55" fill="#DC2626" opacity="0.7"/>
+  <rect x="440" y="275" width="12" height="45" fill="#DC2626" opacity="0.7"/>
+  <rect x="455" y="280" width="12" height="40" fill="#DC2626" opacity="0.7"/>
+  <rect x="470" y="285" width="12" height="35" fill="#DC2626" opacity="0.7"/>
+  <rect x="485" y="290" width="12" height="30" fill="#DC2626" opacity="0.7"/>
+  
+  <!-- Dec: Fading -->
+  <rect x="515" y="295" width="12" height="25" fill="#DC2626" opacity="0.6"/>
+  <rect x="530" y="300" width="12" height="20" fill="#DC2626" opacity="0.6"/>
+  <rect x="545" y="298" width="12" height="22" fill="#DC2626" opacity="0.6"/>
+  <rect x="560" y="302" width="12" height="18" fill="#DC2626" opacity="0.6"/>
+  <rect x="575" y="305" width="12" height="15" fill="#DC2626" opacity="0.6"/>
+  <rect x="590" y="300" width="12" height="20" fill="#DC2626" opacity="0.6"/>
+  <rect x="605" y="297" width="12" height="23" fill="#DC2626" opacity="0.6"/>
+  <rect x="620" y="303" width="12" height="17" fill="#DC2626" opacity="0.6"/>
+  <rect x="635" y="307" width="12" height="13" fill="#DC2626" opacity="0.5"/>
+  <rect x="650" y="305" width="12" height="15" fill="#DC2626" opacity="0.5"/>
+  <rect x="665" y="308" width="12" height="12" fill="#DC2626" opacity="0.5"/>
+  <rect x="680" y="310" width="12" height="10" fill="#DC2626" opacity="0.5"/>
+  <rect x="695" y="312" width="12" height="8" fill="#DC2626" opacity="0.5"/>
+  
+  <!-- CUMULATIVE RETURN LINE (blue) -->
+  <polyline 
+    points="130,170 145,168 160,172 175,175 190,180 205,195 220,200 235,205 250,215 265,225 280,232 295,245 310,260 325,275 340,280 355,275 370,270 385,265 400,258 415,260 430,255 445,250 460,248 475,245 490,240 505,242 520,245 535,250 550,252 565,258 580,265 595,260 610,255 625,250 640,255 655,260 670,265 685,262 700,258 715,255 730,260"
+    fill="none" 
+    stroke="#2563EB" 
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+  
+  <!-- Data points on return line -->
+  <circle cx="130" cy="170" r="3" fill="#2563EB"/>
+  <circle cx="310" cy="260" r="4" fill="#2563EB" stroke="white" stroke-width="1"/>
+  <circle cx="325" cy="275" r="4" fill="#2563EB" stroke="white" stroke-width="1"/>
+  <circle cx="730" cy="260" r="3" fill="#2563EB"/>
+  
+  <!-- EVENT ANNOTATIONS -->
+  <!-- Oct 7 marker -->
+  <line x1="130" y1="80" x2="130" y2="420" stroke="#6B7280" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="95" y="380" width="70" height="35" rx="3" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <text x="130" y="395" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#92400E">Oct 7</text>
+  <text x="130" y="407" font-family="Arial, sans-serif" font-size="7" text-anchor="middle" fill="#92400E">Hamas attack</text>
+  
+  <!-- Oct 13 marker (SWU tweet) -->
+  <line x1="200" y1="80" x2="200" y2="230" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="160" y="85" width="80" height="35" rx="3" fill="#FEE2E2" stroke="#FECACA" stroke-width="1"/>
+  <text x="200" y="100" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#991B1B">Oct 13</text>
+  <text x="200" y="112" font-family="Arial, sans-serif" font-size="7" text-anchor="middle" fill="#991B1B">SWU tweet</text>
+  
+  <!-- Oct 30 marker (Peak) -->
+  <line x1="320" y1="95" x2="320" y2="100" stroke="#DC2626" stroke-width="1"/>
+  <rect x="280" y="65" width="80" height="25" rx="3" fill="#DC2626" stroke="#B91C1C" stroke-width="1"/>
+  <text x="320" y="82" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" fill="white">PEAK: 71 posts</text>
+  
+  <!-- Nov 2 marker (Earnings) -->
+  <line x1="340" y1="120" x2="340" y2="200" stroke="#059669" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="300" y="125" width="80" height="35" rx="3" fill="#D1FAE5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="340" y="140" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#065F46">Nov 2</text>
+  <text x="340" y="152" font-family="Arial, sans-serif" font-size="7" text-anchor="middle" fill="#065F46">Q4 Earnings</text>
+  
+  <!-- Legend -->
+  <rect x="560" y="455" width="260" height="70" rx="5" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="575" y="470" width="20" height="12" fill="#DC2626" opacity="0.7"/>
+  <text x="605" y="480" font-family="Arial, sans-serif" font-size="10" fill="#374151">Boycott mentions (daily count)</text>
+  <line x1="575" y1="498" x2="595" y2="498" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="585" cy="498" r="3" fill="#2563EB"/>
+  <text x="605" y="502" font-family="Arial, sans-serif" font-size="10" fill="#374151">Cumulative return (% from Oct 1)</text>
+  
+  <!-- Key statistics box -->
+  <rect x="80" y="455" width="200" height="70" rx="5" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="95" y="475" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">Period Statistics:</text>
+  <text x="95" y="493" font-family="Arial, sans-serif" font-size="9" fill="#6B7280">Total boycott posts: 847</text>
+  <text x="95" y="507" font-family="Arial, sans-serif" font-size="9" fill="#6B7280">Cumulative return: −9.8%</text>
+  <text x="95" y="521" font-family="Arial, sans-serif" font-size="9" fill="#6B7280">Professional news mentions: 0</text>
+  
+  <!-- Interpretation box -->
+  <rect x="300" y="455" width="240" height="70" rx="5" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <text x="315" y="475" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#92400E">Interpretation:</text>
+  <text x="315" y="493" font-family="Arial, sans-serif" font-size="9" fill="#78350F">Stock declined during boycott period,</text>
+  <text x="315" y="507" font-family="Arial, sans-serif" font-size="9" fill="#78350F">but correlation ≠ causation. Earnings</text>
+  <text x="315" y="521" font-family="Arial, sans-serif" font-size="9" fill="#78350F">miss and China weakness also cited.</text>
+  
+</svg>

@@ -1,0 +1,51 @@
+file_path,file_name,file_size_mb,total_rows_inventory,min_date,max_date,date_column,has_full_text,error,year_dir_inventory,brand,year,year_dir_quality,total_rows_quality,full_text_null,full_text_empty,full_text_missing_pct,date_null,date_unparseable,date_missing_pct,date_min,date_max,url_null,url_empty,url_missing_pct,page_type_null,page_type_missing_pct,country_code_null,country_code_missing_pct,sentiment_null,sentiment_missing_pct,sentiment_positive,sentiment_negative,sentiment_neutral,difference
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Chipotle.csv,Chipotle.csv,27.59,10384,2019-12-31,2020-12-31,Date,True,,2020 (1),Chipotle,2020.0,,0,,,,,,,,,,,,,,,,,,,,,10384
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Chipotle.csv,Chipotle.csv,95.03,37188,2021-01-01,2021-12-31,Date,True,,2021,Chipotle,2021.0,,0,,,,,,,,,,,,,,,,,,,,,37188
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Chipotle.csv,Chipotle.csv,109.71,141582,2021-01-01,2021-12-31,Date,True,,2021_py,Chipotle,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Chipotle.csv,Chipotle.csv,95.03,37188,2021-01-01,2021-12-31,Date,True,,2021_ss,Chipotle,2021.0,,0,,,,,,,,,,,,,,,,,,,,,37188
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Chipotle.csv,Chipotle.csv,70.22,22483,2021-12-31,2022-12-31,Date,True,,2022,Chipotle,2022.0,,0,,,,,,,,,,,,,,,,,,,,,22483
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Chipotle.csv,Chipotle.csv,55.52,20855,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Chipotle,2023.0,,0,,,,,,,,,,,,,,,,,,,,,20855
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Deliveroo.csv,Deliveroo.csv,9.71,3525,2020-01-02,2020-12-31,Date,True,,2020 (1),Deliveroo,2020.0,,0,,,,,,,,,,,,,,,,,,,,,3525
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Deliveroo.csv,Deliveroo.csv,38.03,12996,2021-01-01,2021-12-31,Date,True,,2021,Deliveroo,2021.0,,0,,,,,,,,,,,,,,,,,,,,,12996
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Deliveroo.csv,Deliveroo.csv,56.5,141582,2021-01-01,2021-12-31,Date,True,,2021_py,Deliveroo,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Deliveroo.csv,Deliveroo.csv,38.03,12996,2021-01-01,2021-12-31,Date,True,,2021_ss,Deliveroo,2021.0,,0,,,,,,,,,,,,,,,,,,,,,12996
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Deliveroo.csv,Deliveroo.csv,11.56,4866,2022-01-02,2022-12-31,Date,True,,2022,Deliveroo,2022.0,,0,,,,,,,,,,,,,,,,,,,,,4866
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Deliveroo.csv,Deliveroo.csv,12.94,4128,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Deliveroo,2023.0,,0,,,,,,,,,,,,,,,,,,,,,4128
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Krispy Kreme.csv,Krispy Kreme.csv,0.35,86,2020-01-24,2020-12-27,Date,True,,2020 (1),Krispy Kreme,2020.0,,0,,,,,,,,,,,,,,,,,,,,,86
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Krispy Kreme.csv,Krispy Kreme.csv,4.52,409,2021-01-19,2021-12-18,Date,True,,2021,Krispy Kreme,2021.0,,0,,,,,,,,,,,,,,,,,,,,,409
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Krispy Kreme.csv,Krispy Kreme.csv,24.97,141582,2021-01-19,2021-12-18,Date,True,,2021_py,Krispy Kreme,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Krispy Kreme.csv,Krispy Kreme.csv,4.52,409,2021-01-19,2021-12-18,Date,True,,2021_ss,Krispy Kreme,2021.0,,0,,,,,,,,,,,,,,,,,,,,,409
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Krispy Kreme.csv,Krispy Kreme.csv,0.23,62,2022-01-07,2022-12-30,Date,True,,2022,Krispy Kreme,2022.0,,0,,,,,,,,,,,,,,,,,,,,,62
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Krispy Kreme.csv,Krispy Kreme.csv,0.83,115,2023-01-10,2023-12-27,Date,True,,Brandwatch 2023,Krispy Kreme,2023.0,,0,,,,,,,,,,,,,,,,,,,,,115
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Starbucks.csv,Starbucks.csv,374.37,133367,2019-12-31,2020-12-31,Date,True,,2020 (1),Starbucks,2020.0,,0,,,,,,,,,,,,,,,,,,,,,133367
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Starbucks.csv,Starbucks.csv,614.98,141582,2020-12-31,2021-12-31,Date,True,,2021,Starbucks,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Starbucks.csv,Starbucks.csv,613.4,141582,2020-12-31,2021-12-31,Date,True,,2021_py,Starbucks,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Starbucks.csv,Starbucks.csv,614.98,141582,2020-12-31,2021-12-31,Date,True,,2021_ss,Starbucks,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Starbucks.csv,Starbucks.csv,455.11,121555,2021-12-31,2022-12-31,Date,True,,2022,Starbucks,2022.0,,0,,,,,,,,,,,,,,,,,,,,,121555
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Starbucks.csv,Starbucks.csv,475.94,114841,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Starbucks,2023.0,,0,,,,,,,,,,,,,,,,,,,,,114841
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Wendy.csv,Wendy.csv,115.95,32631,2019-12-31,2020-12-31,Date,True,,2020 (1),Wendy,2020.0,,0,,,,,,,,,,,,,,,,,,,,,32631
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Wendy.csv,Wendy.csv,251.13,67477,2020-12-31,2021-12-31,Date,True,,2021,Wendy,2021.0,,0,,,,,,,,,,,,,,,,,,,,,67477
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Wendy.csv,Wendy.csv,261.08,141582,2020-12-31,2021-12-31,Date,True,,2021_py,Wendy,2021.0,,0,,,,,,,,,,,,,,,,,,,,,141582
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Wendy.csv,Wendy.csv,251.13,67477,2020-12-31,2021-12-31,Date,True,,2021_ss,Wendy,2021.0,,0,,,,,,,,,,,,,,,,,,,,,67477
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Wendy.csv,Wendy.csv,162.45,38144,2021-12-31,2022-12-31,Date,True,,2022,Wendy,2022.0,,0,,,,,,,,,,,,,,,,,,,,,38144
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Wendy.csv,Wendy.csv,129.03,33992,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Wendy,2023.0,,0,,,,,,,,,,,,,,,,,,,,,33992
+,,,0,,,,,,,chipotle,2020.0,2020 (1),10384,0.0,0.0,0.0,0.0,0.0,0.0,2019-12-31,2020-12-31,0.0,0.0,0.0,0.0,0.0,3664.0,35.29,0.0,0.0,367.0,5329.0,4688.0,-10384
+,,,0,,,,,,,chipotle,2021.0,2021,37188,0.0,0.0,0.0,0.0,0.0,0.0,2021-01-01,2021-12-31,0.0,0.0,0.0,0.0,0.0,21328.0,57.35,0.0,0.0,2036.0,10928.0,24224.0,-37188
+,,,0,,,,,,,chipotle,2022.0,2022,22483,0.0,0.0,0.0,0.0,0.0,0.0,2021-12-31,2022-12-31,0.0,0.0,0.0,0.0,0.0,11474.0,51.03,0.0,0.0,393.0,3632.0,18458.0,-22483
+,,,0,,,,,,,chipotle,2023.0,Brandwatch 2023,20855,0.0,0.0,0.0,0.0,0.0,0.0,2022-12-31,2023-12-31,0.0,0.0,0.0,0.0,0.0,13861.0,66.46,0.0,0.0,545.0,9784.0,10526.0,-20855
+,,,0,,,,,,,deliveroo,2020.0,2020 (1),3525,0.0,0.0,0.0,0.0,0.0,0.0,2020-01-02,2020-12-31,0.0,0.0,0.0,0.0,0.0,1442.0,40.91,0.0,0.0,135.0,1017.0,2373.0,-3525
+,,,0,,,,,,,deliveroo,2021.0,2021,12996,0.0,0.0,0.0,0.0,0.0,0.0,2021-01-01,2021-12-31,0.0,0.0,0.0,0.0,0.0,5589.0,43.01,0.0,0.0,947.0,1750.0,10299.0,-12996
+,,,0,,,,,,,deliveroo,2022.0,2022,4866,0.0,0.0,0.0,0.0,0.0,0.0,2022-01-02,2022-12-31,0.0,0.0,0.0,0.0,0.0,2678.0,55.03,0.0,0.0,109.0,1125.0,3632.0,-4866
+,,,0,,,,,,,deliveroo,2023.0,Brandwatch 2023,4128,0.0,0.0,0.0,0.0,0.0,0.0,2022-12-31,2023-12-31,0.0,0.0,0.0,0.0,0.0,2407.0,58.31,0.0,0.0,79.0,994.0,3055.0,-4128
+,,,0,,,,,,,krispy kreme,2020.0,2020 (1),86,0.0,0.0,0.0,0.0,0.0,0.0,2020-01-24,2020-12-27,0.0,0.0,0.0,0.0,0.0,25.0,29.07,0.0,0.0,18.0,18.0,50.0,-86
+,,,0,,,,,,,krispy kreme,2021.0,2021,409,0.0,0.0,0.0,0.0,0.0,0.0,2021-01-19,2021-12-18,0.0,0.0,0.0,0.0,0.0,53.0,12.96,0.0,0.0,10.0,36.0,363.0,-409
+,,,0,,,,,,,krispy kreme,2022.0,2022,62,0.0,0.0,0.0,0.0,0.0,0.0,2022-01-07,2022-12-30,0.0,0.0,0.0,0.0,0.0,26.0,41.94,0.0,0.0,15.0,14.0,33.0,-62
+,,,0,,,,,,,krispy kreme,2023.0,Brandwatch 2023,115,0.0,0.0,0.0,0.0,0.0,0.0,2023-01-10,2023-12-27,0.0,0.0,0.0,0.0,0.0,63.0,54.78,0.0,0.0,3.0,22.0,90.0,-115
+,,,0,,,,,,,starbucks,2020.0,2020 (1),133367,0.0,0.0,0.0,0.0,0.0,0.0,2019-12-31,2020-12-31,0.0,0.0,0.0,0.0,0.0,31510.0,23.63,0.0,0.0,14993.0,80702.0,37672.0,-133367
+,,,0,,,,,,,starbucks,2021.0,2021,141582,0.0,0.0,0.0,0.0,0.0,0.0,2020-12-31,2021-12-31,0.0,0.0,0.0,0.0,0.0,35373.0,24.98,0.0,0.0,5128.0,65947.0,70507.0,-141582
+,,,0,,,,,,,starbucks,2022.0,2022,121555,0.0,0.0,0.0,0.0,0.0,0.0,2021-12-31,2022-12-31,0.0,0.0,0.0,0.0,0.0,57037.0,46.92,0.0,0.0,8163.0,51562.0,61830.0,-121555
+,,,0,,,,,,,starbucks,2023.0,Brandwatch 2023,114841,0.0,0.0,0.0,0.0,0.0,0.0,2022-12-31,2023-12-31,0.0,0.0,0.0,0.0,0.0,42115.0,36.67,0.0,0.0,2035.0,73757.0,39049.0,-114841
+,,,0,,,,,,,wendy,2020.0,2020 (1),32631,0.0,0.0,0.0,0.0,0.0,0.0,2019-12-31,2020-12-31,0.0,0.0,0.0,0.0,0.0,11763.0,36.05,0.0,0.0,1455.0,11487.0,19689.0,-32631
+,,,0,,,,,,,wendy,2021.0,2021,67477,0.0,0.0,0.0,0.0,0.0,0.0,2020-12-31,2021-12-31,0.0,0.0,0.0,0.0,0.0,30588.0,45.33,0.0,0.0,1636.0,38372.0,27469.0,-67477
+,,,0,,,,,,,wendy,2022.0,2022,38144,0.0,0.0,0.0,0.0,0.0,0.0,2021-12-31,2022-12-31,0.0,0.0,0.0,0.0,0.0,14566.0,38.19,0.0,0.0,1310.0,12279.0,24555.0,-38144
+,,,0,,,,,,,wendy,2023.0,Brandwatch 2023,33992,0.0,0.0,0.0,0.0,0.0,0.0,2022-12-31,2023-12-31,0.0,0.0,0.0,0.0,0.0,11485.0,33.79,0.0,0.0,1160.0,17938.0,14894.0,-33992

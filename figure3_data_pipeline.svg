@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6B7280"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="900" height="650" fill="#FAFAFA"/>
+  
+  <!-- Title -->
+  <text x="450" y="30" font-family="Georgia, serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">Figure 3: Data Construction Pipeline</text>
+  
+  <!-- ==================== ROW 1: DATA SOURCES ==================== -->
+  <text x="450" y="65" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#6B7280">DATA SOURCES</text>
+  
+  <!-- Brandwatch -->
+  <rect x="80" y="85" width="200" height="80" rx="8" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="180" y="110" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1E40AF">Brandwatch</text>
+  <text x="180" y="128" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#1E3A8A">Social media aggregator</text>
+  <text x="180" y="145" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#3B82F6">800,686 raw posts</text>
+  <text x="180" y="158" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">Twitter, Reddit, Tumblr, blogs</text>
+  
+  <!-- RavenPack -->
+  <rect x="350" y="85" width="200" height="80" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="110" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#065F46">RavenPack</text>
+  <text x="450" y="128" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#064E3B">News analytics</text>
+  <text x="450" y="145" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#059669">318 labor events</text>
+  <text x="450" y="158" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">WSJ, Bloomberg, Reuters, wires</text>
+  
+  <!-- Refinitiv -->
+  <rect x="620" y="85" width="200" height="80" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" filter="url(#shadow)"/>
+  <text x="720" y="110" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#991B1B">Refinitiv</text>
+  <text x="720" y="128" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#7F1D1D">Market data</text>
+  <text x="720" y="145" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#DC2626">Daily returns</text>
+  <text x="720" y="158" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">SBUX, CMG, WEN, DNUT, SPY</text>
+  
+  <!-- Arrows down from sources -->
+  <line x1="180" y1="165" x2="180" y2="195" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="450" y1="165" x2="450" y2="195" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="720" y1="165" x2="720" y2="195" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  
+  <!-- ==================== ROW 2: PROCESSING ==================== -->
+  <text x="450" y="215" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#6B7280">PROCESSING</text>
+  
+  <!-- Deduplication -->
+  <rect x="80" y="230" width="200" height="95" rx="6" fill="white" stroke="#D1D5DB" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="180" y="252" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Deduplication</text>
+  <line x1="100" y1="262" x2="260" y2="262" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="180" y="280" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">1. URL exact match</text>
+  <text x="180" y="295" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">2. Text fingerprint (200 char)</text>
+  <text x="180" y="313" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#DC2626">↓ 67.3% reduction</text>
+  
+  <!-- News Classification -->
+  <rect x="350" y="230" width="200" height="95" rx="6" fill="white" stroke="#D1D5DB" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="450" y="252" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">News Classification</text>
+  <line x1="370" y1="262" x2="530" y2="262" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="450" y="280" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Event type extraction</text>
+  <text x="450" y="295" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">Boycott text search</text>
+  <text x="450" y="313" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#059669">2 boycott / 318 labor</text>
+  
+  <!-- Returns Calculation -->
+  <rect x="620" y="230" width="200" height="95" rx="6" fill="white" stroke="#D1D5DB" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="720" y="252" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Returns Calculation</text>
+  <line x1="640" y1="262" x2="800" y2="262" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="720" y="280" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">AR = R_stock − R_market</text>
+  <text x="720" y="295" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">CAR = Σ AR over window</text>
+  <text x="720" y="313" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#2563EB">2,847 brand-days</text>
+  
+  <!-- Arrows down -->
+  <line x1="180" y1="325" x2="180" y2="355" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="450" y1="325" x2="450" y2="355" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="720" y1="325" x2="720" y2="355" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  
+  <!-- ==================== ROW 3: CLASSIFICATION & MERGE ==================== -->
+  <text x="450" y="375" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#6B7280">CLASSIFICATION &amp; INTEGRATION</text>
+  
+  <!-- Boycott Classifier -->
+  <rect x="80" y="390" width="200" height="100" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" filter="url(#shadow)"/>
+  <text x="180" y="412" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400E">Boycott Classifier</text>
+  <line x1="100" y1="422" x2="260" y2="422" stroke="#FCD34D" stroke-width="1"/>
+  <text x="180" y="440" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#78350F">Rule-based: keyword + proximity</text>
+  <text x="180" y="455" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#78350F">"boycott" within 100 chars of brand</text>
+  <text x="180" y="475" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#059669">Precision: 86% | Recall: 92%</text>
+  
+  <!-- Coverage Comparison -->
+  <rect x="350" y="390" width="200" height="100" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="412" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#991B1B">Coverage Analysis</text>
+  <line x1="370" y1="422" x2="530" y2="422" stroke="#FECACA" stroke-width="1"/>
+  <text x="450" y="445" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#7F1D1D">Social media: 850 brand-days</text>
+  <text x="450" y="462" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#7F1D1D">Professional news: 2 mentions</text>
+  <text x="450" y="482" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#DC2626">Ratio: 425 : 1</text>
+  
+  <!-- Panel Construction -->
+  <rect x="620" y="390" width="200" height="100" rx="6" fill="#E0E7FF" stroke="#6366F1" stroke-width="2" filter="url(#shadow)"/>
+  <text x="720" y="412" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#3730A3">Panel Construction</text>
+  <line x1="640" y1="422" x2="800" y2="422" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="720" y="440" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#4338CA">Merge on brand × date</text>
+  <text x="720" y="455" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#4338CA">Aggregate posts to brand-day</text>
+  <text x="720" y="475" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#6366F1">261,780 posts → 5,682 days</text>
+  
+  <!-- Converging arrows to final dataset -->
+  <line x1="180" y1="490" x2="180" y2="520" stroke="#6B7280" stroke-width="1.5"/>
+  <line x1="180" y1="520" x2="400" y2="555" stroke="#6B7280" stroke-width="1.5"/>
+  <line x1="450" y1="490" x2="450" y2="555" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="720" y1="490" x2="720" y2="520" stroke="#6B7280" stroke-width="1.5"/>
+  <line x1="720" y1="520" x2="500" y2="555" stroke="#6B7280" stroke-width="1.5"/>
+  
+  <!-- ==================== ROW 4: FINAL DATASET ==================== -->
+  <rect x="300" y="560" width="300" height="70" rx="8" fill="#1F2937" stroke="#111827" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="585" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="white">ANALYSIS DATASET</text>
+  <text x="450" y="605" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#9CA3AF">2,847 brand-days | 60 boycott events | 318 labor events</text>
+  <text x="450" y="622" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#6B7280">4 brands × 4 years (Dec 2019 – Dec 2023)</text>
+  
+  <!-- Sample counts annotation -->
+  <rect x="80" y="545" width="150" height="55" rx="4" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="155" y="563" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" fill="#374151">Sample Sizes</text>
+  <text x="155" y="578" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">SBUX: 1,461 days, 13 events</text>
+  <text x="155" y="590" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">CMG: 1,458 days, 22 events</text>
+  
+  <rect x="670" y="545" width="150" height="55" rx="4" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="745" y="563" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle" fill="#374151">Sample Sizes</text>
+  <text x="745" y="578" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">WEN: 1,456 days, 18 events</text>
+  <text x="745" y="590" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="#6B7280">DNUT: 1,307 days, 7 events</text>
+  
+</svg>

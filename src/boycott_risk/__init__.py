@@ -1,0 +1,1 @@
+"""Boycott risk project package."""

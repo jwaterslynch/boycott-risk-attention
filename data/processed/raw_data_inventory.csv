@@ -1,0 +1,31 @@
+file_path,file_name,file_size_mb,total_rows,min_date,max_date,date_column,has_full_text,error,year_dir,brand
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Starbucks.csv,Starbucks.csv,374.37,133367,2019-12-31,2020-12-31,Date,True,,2020 (1),Starbucks
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Chipotle.csv,Chipotle.csv,27.59,10384,2019-12-31,2020-12-31,Date,True,,2020 (1),Chipotle
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Wendy.csv,Wendy.csv,115.95,32631,2019-12-31,2020-12-31,Date,True,,2020 (1),Wendy
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Krispy Kreme.csv,Krispy Kreme.csv,0.35,86,2020-01-24,2020-12-27,Date,True,,2020 (1),Krispy Kreme
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2020 (1)/Deliveroo.csv,Deliveroo.csv,9.71,3525,2020-01-02,2020-12-31,Date,True,,2020 (1),Deliveroo
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Starbucks.csv,Starbucks.csv,614.98,141582,2020-12-31,2021-12-31,Date,True,,2021,Starbucks
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Chipotle.csv,Chipotle.csv,95.03,37188,2021-01-01,2021-12-31,Date,True,,2021,Chipotle
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Wendy.csv,Wendy.csv,251.13,67477,2020-12-31,2021-12-31,Date,True,,2021,Wendy
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Krispy Kreme.csv,Krispy Kreme.csv,4.52,409,2021-01-19,2021-12-18,Date,True,,2021,Krispy Kreme
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021/Deliveroo.csv,Deliveroo.csv,38.03,12996,2021-01-01,2021-12-31,Date,True,,2021,Deliveroo
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Starbucks.csv,Starbucks.csv,613.4,141582,2020-12-31,2021-12-31,Date,True,,2021_py,Starbucks
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Chipotle.csv,Chipotle.csv,109.71,141582,2021-01-01,2021-12-31,Date,True,,2021_py,Chipotle
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Wendy.csv,Wendy.csv,261.08,141582,2020-12-31,2021-12-31,Date,True,,2021_py,Wendy
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Krispy Kreme.csv,Krispy Kreme.csv,24.97,141582,2021-01-19,2021-12-18,Date,True,,2021_py,Krispy Kreme
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_py/Deliveroo.csv,Deliveroo.csv,56.5,141582,2021-01-01,2021-12-31,Date,True,,2021_py,Deliveroo
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Starbucks.csv,Starbucks.csv,614.98,141582,2020-12-31,2021-12-31,Date,True,,2021_ss,Starbucks
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Chipotle.csv,Chipotle.csv,95.03,37188,2021-01-01,2021-12-31,Date,True,,2021_ss,Chipotle
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Wendy.csv,Wendy.csv,251.13,67477,2020-12-31,2021-12-31,Date,True,,2021_ss,Wendy
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Krispy Kreme.csv,Krispy Kreme.csv,4.52,409,2021-01-19,2021-12-18,Date,True,,2021_ss,Krispy Kreme
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2021_ss/Deliveroo.csv,Deliveroo.csv,38.03,12996,2021-01-01,2021-12-31,Date,True,,2021_ss,Deliveroo
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Starbucks.csv,Starbucks.csv,455.11,121555,2021-12-31,2022-12-31,Date,True,,2022,Starbucks
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Chipotle.csv,Chipotle.csv,70.22,22483,2021-12-31,2022-12-31,Date,True,,2022,Chipotle
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Wendy.csv,Wendy.csv,162.45,38144,2021-12-31,2022-12-31,Date,True,,2022,Wendy
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Krispy Kreme.csv,Krispy Kreme.csv,0.23,62,2022-01-07,2022-12-30,Date,True,,2022,Krispy Kreme
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/2022/Deliveroo.csv,Deliveroo.csv,11.56,4866,2022-01-02,2022-12-31,Date,True,,2022,Deliveroo
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Starbucks.csv,Starbucks.csv,475.94,114841,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Starbucks
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Chipotle.csv,Chipotle.csv,55.52,20855,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Chipotle
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Wendy.csv,Wendy.csv,129.03,33992,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Wendy
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Krispy Kreme.csv,Krispy Kreme.csv,0.83,115,2023-01-10,2023-12-27,Date,True,,Brandwatch 2023,Krispy Kreme
+/Volumes/Jules Hardrive/data/brandwatch/csv_out/Brandwatch 2023/Deliveroo.csv,Deliveroo.csv,12.94,4128,2022-12-31,2023-12-31,Date,True,,Brandwatch 2023,Deliveroo

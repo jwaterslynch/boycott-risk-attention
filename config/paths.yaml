@@ -1,0 +1,8 @@
+brandwatch:
+  duckdb_path: "/Volumes/Jules Hardrive/data/brandwatch/brandwatch.duckdb"
+
+ravenpack:
+  raw_dir: "/Volumes/Jules Hardrive/data/ravenpack"
+
+refinitiv:
+  raw_dir: "/Volumes/Jules Hardrive/data/refinitiv"

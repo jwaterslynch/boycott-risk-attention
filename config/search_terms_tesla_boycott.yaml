@@ -1,0 +1,35 @@
+# Search terms for identifying Tesla boycott-related events in RavenPack
+# Note: Tesla's correct RP_ENTITY_ID is DD3BB1 (not 228D42 which is Microsoft)
+
+tesla_entity_id: "DD3BB1"
+
+boycott_terms:
+  - boycott
+  - boycotts
+  - "call for boycott"
+  - "boycott of tesla"
+  - "boycott tesla"
+  - "illegal boycott"
+  - "consumer boycott"
+
+protest_terms:
+  - protest
+  - protests
+  - "global protest"
+  - "national boycott"
+  - "global boycott"
+  - "protest movement"
+
+democracy_terms:
+  - "our democracy"
+  - "destroy our democracy"
+  - "threat to democracy"
+
+context_terms:
+  - "Elon Musk"
+  - "Tesla owners"
+  - "Tesla Takedown"
+  - "anti-Musk"
+  - "Musk critics"
+  - "federal government"
+
